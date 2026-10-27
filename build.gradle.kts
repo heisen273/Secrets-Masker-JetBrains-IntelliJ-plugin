@@ -5,7 +5,7 @@ plugins {
 }
 
 group = "com"
-version = "1.0.821"
+version = "1.0.822"
 
 tasks {
     withType<JavaCompile> {
@@ -17,7 +17,7 @@ tasks {
     }
     patchPluginXml {
         sinceBuild.set("222")
-        untilBuild.set("252.*")
+        untilBuild.set("263.*")
     }
     buildPlugin {
         archiveBaseName.set("SecretsMasker")
